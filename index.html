@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth scroll-pt-24">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Optimizaciones SEO (Title, Meta Description, Favicon, RRSS) -->
+    <title>L'Essenza Italiana | Auténtica Gastronomía y el Mejor Tiramisú por Jesús E. Carranza</title>
+    <meta name="description" content="Descubre la auténtica gastronomía italiana, la liturgia de la mesa, y el secreto del mejor tiramisú casero. Una profunda investigación culinaria por Jesús Enrique Carranza González.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍰</text></svg>">
+    
+    <!-- Open Graph / Meta Etiquetas Sociales -->
+    <meta property="og:title" content="L'Essenza Italiana | Auténtica Gastronomía y Tiramisú">
+    <meta property="og:description" content="Descubre la auténtica gastronomía italiana y el mejor tiramisú casero con Jesús Enrique Carranza González.">
+    <meta property="og:type" content="website">
+
+    <!-- Marcado de Datos Estructurados JSON-LD para IA y SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "name": "L'Essenza Italiana",
+          "description": "Descubre la auténtica gastronomía italiana, la liturgia de la mesa, y el mejor tiramisú casero.",
+          "author": {
+            "@type": "Person",
+            "name": "Jesús Enrique Carranza González",
+            "url": "https://www.jcarranza71.com"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el secreto de un buen tiramisú?",
+              "acceptedAnswer": { "@type": "Answer", "text": "El secreto reside en utilizar queso mascarpone fresco, bizcochos savoiardi de calidad, café espresso fuerte y cacao puro, respetando los tiempos de reposo." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué significa L'Essenza Italiana?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Significa la búsqueda de la pureza en las recetas tradicionales italianas, huyendo de adulteraciones comerciales." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Es necesario reservar mesa?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Sí, recomendamos encarecidamente reservar mesa con antelación debido a nuestra capacidad limitada y alta demanda." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Tenéis opciones vegetarianas?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Por supuesto. Ofrecemos hamburguesa vegetal, pasta vegana y ensaladas mediterráneas." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Quién es el autor de esta página?",
+              "acceptedAnswer": { "@type": "Answer", "text": "El autor e investigador gastronómico de este proyecto es Jesús Enrique Carranza González." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Tipografías: Playfair Display (Elegancia clásica) y Montserrat (Legibilidad moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Iconos Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS para estilos Mobile-First -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'], 
+                        serif: ['Playfair Display', 'serif'], 
+                    },
+                    colors: {
+                        pasta: {
+                            50: '#FDFBF7',
+                            100: '#F9F4E8', 
+                            200: '#F1E4C3',
+                            800: '#8A7340',
+                            900: '#4A3E22',
+                        },
+                        tomate: {
+                            500: '#E53935', 
+                            600: '#D32F2F', 
+                            700: '#B71C1C',
+                        },
+                        albahaca: {
+                            500: '#4CAF50',
+                            600: '#388E3C', 
+                            900: '#1B5E20',
+                        },
+                        carbon: '#2C2C2C', 
+                    },
+                    fontSize: {
+                        base: '16px', 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ajustes básicos y transiciones */
+        body {
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+            font-size: 16px;
+        }
+        .hero-image {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        #mobile-menu::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Cabecera Fija -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-pasta-50/90 backdrop-blur-md shadow-sm transition-all duration-300 border-b border-pasta-200" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i class="ph ph-fork-knife text-3xl text-tomate-600"></i>
+                    <span class="font-serif text-2xl font-bold tracking-wide text-carbon">L'Essenza <span class="text-tomate-600 italic">Italiana</span></span>
+                </div>
+                
+                <!-- Menú Hamburguesa -->
+                <div class="flex items-center">
+                    <button id="menu-btn" class="p-2 text-carbon hover:text-tomate-600 transition-colors focus:outline-none" aria-label="Abrir menú">
+                        <i class="ph ph-list text-4xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay Menú de Navegación -->
+    <nav id="mobile-menu" class="fixed inset-y-0 right-0 w-full sm:w-96 bg-pasta-100 z-40 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col pt-24 px-8 pb-8 overflow-y-auto">
+        <div class="text-sm font-bold text-albahaca-600 uppercase tracking-widest mb-8 border-b border-pasta-200 pb-4">Menú de Navegación</div>
+        <ul class="flex flex-col space-y-6 font-serif text-2xl text-carbon">
+            <li><a href="#inicio" class="menu-link hover:text-tomate-600 transition-colors block">Inicio</a></li>
+            <li><a href="#historia" class="menu-link hover:text-tomate-600 transition-colors block">Evolución Histórica</a></li>
+            <li><a href="#liturgia" class="menu-link hover:text-tomate-600 transition-colors block">Liturgia de la Mesa</a></li>
+            <li><a href="#geografia" class="menu-link hover:text-tomate-600 transition-colors block">Geografía del Sabor</a></li>
+            <li><a href="#chef" class="menu-link hover:text-tomate-600 transition-colors block">Nuestro Chef</a></li>
+            <li><a href="#especialidad" class="menu-link hover:text-tomate-600 transition-colors block text-pasta-800">Plato Estrella</a></li>
+            <li><a href="#ingredientes" class="menu-link hover:text-tomate-600 transition-colors block">Ingredientes</a></li>
+            <li><a href="#vinhos" class="menu-link hover:text-tomate-600 transition-colors block">Carta de Vinos</a></li>
+            <li><a href="#precios" class="menu-link hover:text-tomate-600 transition-colors block">Precios</a></li>
+            <li><a href="#recetas" class="menu-link hover:text-tomate-600 transition-colors block">Recetas Auténticas</a></li>
+            <li><a href="#pasion-tiramisu" class="menu-link hover:text-tomate-600 transition-colors block">Soy un apasionado del tiramisú</a></li>
+            <li><a href="#references" class="menu-link hover:text-tomate-600 transition-colors block">Referencias Visuales & Tutoriales</a></li>
+            <li><a href="#eventos" class="menu-link hover:text-tomate-600 transition-colors block">Eventos Especiales</a></li>
+            <li><a href="#eventos-privados" class="menu-link hover:text-tomate-600 transition-colors block">Celebraciones</a></li>
+            <li><a href="#promocion" class="menu-link hover:text-tomate-600 transition-colors block font-semibold text-tomate-500">Promoción</a></li>
+            <li><a href="#opiniones" class="menu-link hover:text-tomate-600 transition-colors block">Opiniones</a></li>
+            <li><a href="#reservas-landing" class="menu-link hover:text-tomate-600 transition-colors block font-bold text-tomate-600">Reservar Mesa</a></li>
+            <li><a href="#ubicacion" class="menu-link hover:text-tomate-600 transition-colors block">Ubicación</a></li>
+        </ul>
+        <div class="mt-auto pt-12">
+            <p class="text-pasta-800 text-sm font-sans italic">Investigación sobre la Gastronomía Italiana y su impacto sociocultural.</p>
+        </div>
+    </nav>
+
+    <!-- MAIN que contiene todas las secciones -->
+    <main>
+        
+        <!-- VISTA PRINCIPAL (Home) -->
+        <div id="home-view">
+            
+        <!-- Sección 1: Header / Inicio -->
+        <section id="inicio" class="relative hero-image min-h-screen flex items-center justify-center pt-20">
+            <div class="text-center px-4 max-w-4xl mx-auto z-10">
+                <span class="block text-pasta-200 font-sans font-semibold tracking-widest uppercase mb-4">El Archivo Antropológico Vivo</span>
+                <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight">
+                    La Verdadera <br><span class="text-tomate-500 italic">Restauración Italiana</span>
+                </h1>
+                <p class="text-lg md:text-xl text-pasta-50 font-sans max-w-2xl mx-auto font-light leading-relaxed">
+                    Un escrutinio exhaustivo sobre la genealogía histórica, las reglas de etiqueta inquebrantables y la metodología culinaria precisa detrás de la gastronomía más imitada del mundo.
+                </p>
+                <div class="mt-10">
+                    <a href="#historia" class="inline-block bg-tomate-600 text-white font-sans font-semibold px-8 py-4 rounded-full hover:bg-tomate-700 transition-colors shadow-lg">
+                        Comenzar la Degustación
+                    </a>
+                </div>
+            </div>
+            
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[50px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,110.22,192.39,100.29,236.4,93.26,279.79,75.43,321.39,56.44Z" class="fill-pasta-50"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Sección 2: Historia y Evolución -->
+        <section id="historia" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Genealogía</h2>
+                <h3 class="text-4xl font-serif font-bold text-carbon">Evolución de los Establecimientos</h3>
+                <div class="w-24 h-1 bg-albahaca-500 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-pasta-100 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-albahaca-600 transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></div>
+                    <i class="ph ph-wine text-5xl text-albahaca-600 mb-6"></i>
+                    <h4 class="font-serif text-2xl font-bold mb-4">La Osteria</h4>
+                    <p class="font-sans text-gray-600 leading-relaxed">
+                        El refugio del viajero y la cultura del vino (siglos VII y VIII). Originalmente, el cliente traía su propia comida y el local proveía el espacio comunal y las jarras de vino.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-pasta-100 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-tomate-600 transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></div>
+                    <i class="ph ph-house-line text-5xl text-tomate-600 mb-6"></i>
+                    <h4 class="font-serif text-2xl font-bold mb-4">La Trattoria</h4>
+                    <p class="font-sans text-gray-600 leading-relaxed">
+                        Gestión eminentemente familiar y comida <em>casalinga</em> (casera). Nacida de la necesidad de alimentar a las clases trabajadoras con guisos sustanciosos.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-pasta-100 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-pasta-800 transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></div>
+                    <i class="ph ph-champagne text-5xl text-pasta-800 mb-6"></i>
+                    <h4 class="font-serif text-2xl font-bold mb-4">El Ristorante</h4>
+                    <p class="font-sans text-gray-600 leading-relaxed">
+                        Surgido en el s. XVIII para la burguesía. Se caracteriza por el mantel blanco, servicio meticuloso, y la elevación estética e intelectual de la comida.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: La Liturgia de la Mesa -->
+        <section id="liturgia" class="py-20 bg-pasta-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    <div class="lg:w-1/2">
+                        <img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="" class="rounded-2xl shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500 border-8 border-white">
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Dogma y Protocolo</h2>
+                        <h3 class="text-4xl font-serif font-bold text-carbon mb-6">La Liturgia de la Mesa</h3>
+                        <p class="font-sans text-gray-700 leading-relaxed mb-8">
+                            Sentarse a la mesa (<em>sedersi a tavola</em>) trasciende la nutrición; es un ritual con reglas estructurales inquebrantables. Alterar los planes o el horario (usualmente 13:00h) es una ofensa cultural profunda.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex gap-4 items-start">
+                                <div class="bg-albahaca-100 p-3 rounded-full text-albahaca-600 mt-1">
+                                    <i class="ph ph-number-list text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl font-bold text-carbon">Estructura Secuencial</h4>
+                                    <p class="font-sans text-gray-600"><strong>Antipasto</strong> (Entremés), <strong>Primo Piatto</strong> (Carbohidratos: Pasta/Risotto), <strong>Secondo Piatto</strong> (Proteína limpia), <strong>Contorno</strong> (Guarnición) y <strong>Dolce</strong>.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <div class="bg-tomate-100 p-3 rounded-full text-tomate-600 mt-1">
+                                    <i class="ph ph-coffee text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl font-bold text-carbon">La Doctrina Láctea</h4>
+                                    <p class="font-sans text-gray-600">Prohibido el <em>cappuccino</em> después de las 11:00 AM. Tras comidas pesadas, la digestión solo admite el <em>espresso</em> puro.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <div class="bg-pasta-200 p-3 rounded-full text-pasta-900 mt-1">
+                                    <i class="ph ph-bread text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl font-bold text-carbon">Fare la Scarpetta</h4>
+                                    <p class="font-sans text-gray-600">El pan se parte a mano y recoge la salsa final como cumplido al chef. La pasta larga se enrolla solo con el tenedor en el plato.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Geografía del Sabor -->
+        <section id="geografia" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-albahaca-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Mosaico Cultural</h2>
+                <h3 class="text-4xl font-serif font-bold text-carbon">Geografía del Sabor</h3>
+                <p class="font-sans text-gray-600 mt-4 max-w-2xl mx-auto">No existe una cocina italiana monolítica; es un mosaico hiperfragmentado por el clima y la geografía.</p>
+                <div class="w-24 h-1 bg-tomate-500 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Norte -->
+                <div class="border border-pasta-200 p-8 rounded-tr-3xl rounded-bl-3xl bg-white hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph ph-mountains text-4xl text-pasta-800"></i>
+                        <h4 class="font-serif text-2xl font-bold text-carbon">El Norte Alpino</h4>
+                    </div>
+                    <p class="font-sans text-gray-600 mb-4 text-sm leading-relaxed">
+                        Inviernos rigurosos y ganadería bovina. Dominio absoluto de grasas sólidas (mantequilla) frente al aceite. Reino del arroz, maíz y quesos curados.
+                    </p>
+                    <ul class="font-sans text-sm font-semibold text-pasta-900 space-y-2">
+                        <li>• Risotto alla Milanese</li>
+                        <li>• Lasagne verdi al ragù (Emilia-Romaña)</li>
+                        <li>• Pesto alla Genovese (Liguria)</li>
+                        <li>• Polenta concia (Valle de Aosta)</li>
+                    </ul>
+                </div>
+
+                <!-- Centro -->
+                <div class="border border-pasta-200 p-8 rounded-tr-3xl rounded-bl-3xl bg-white hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph ph-buildings text-4xl text-tomate-600"></i>
+                        <h4 class="font-serif text-2xl font-bold text-carbon">Centro y Lacio</h4>
+                    </div>
+                    <p class="font-sans text-gray-600 mb-4 text-sm leading-relaxed">
+                        Transición grasa y supervivencia pastoril. Intervención de la caza mayor (jabalí en Toscana), carnes a la brasa y uso magistral del queso Pecorino.
+                    </p>
+                    <ul class="font-sans text-sm font-semibold text-tomate-700 space-y-2">
+                        <li>• Spaghetti alla Carbonara (Roma)</li>
+                        <li>• Bistecca alla Fiorentina (Toscana)</li>
+                        <li>• Saltimbocca a la romana</li>
+                        <li>• Pappardelle al cinghiale</li>
+                    </ul>
+                </div>
+
+                <!-- Sur -->
+                <div class="border border-pasta-200 p-8 rounded-tr-3xl rounded-bl-3xl bg-white hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph ph-sun-horizon text-4xl text-albahaca-600"></i>
+                        <h4 class="font-serif text-2xl font-bold text-carbon">Sur y Litoral</h4>
+                    </div>
+                    <p class="font-sans text-gray-600 mb-4 text-sm leading-relaxed">
+                        Soberanía inquebrantable del aceite de oliva virgen extra y la huerta estival (tomate, berenjena). Sabores punzantes y herencia histórica.
+                    </p>
+                    <ul class="font-sans text-sm font-semibold text-albahaca-900 space-y-2">
+                        <li>• Pizza Margherita (Nápoles)</li>
+                        <li>• Caponata y Cannolo (Sicilia)</li>
+                        <li>• Fregola con mariscos (Cerdeña)</li>
+                        <li>• Spaghetti alla puttanesca</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Nuestro Chef -->
+        <section id="chef" class="py-20 bg-pasta-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <i class="ph ph-chef-hat text-5xl text-pasta-800 mb-6 inline-block opacity-80"></i>
+                <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Herencia y Evolución</h2>
+                <h3 class="text-4xl font-serif font-bold text-carbon mb-6">Chef Marco Rossi</h3>
+                <p class="font-sans text-gray-700 leading-relaxed mb-4 text-lg">
+                    Nuestro chef <strong>Marco Rossi</strong> nació en Roma y aprendió a cocinar con su abuela, heredando los secretos mejor guardados de la cocina tradicional italiana.
+                </p>
+                <p class="font-sans text-gray-700 leading-relaxed text-lg">
+                    Su cocina combina recetas tradicionales italianas con técnicas modernas, elevando los platos clásicos a una nueva dimensión sin perder la esencia y el respeto por el producto que caracteriza a la gastronomía de su tierra.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección: Specialità della Casa (Plato Estrella) -->
+        <section id="especialidad" class="py-24 bg-carbon text-pasta-50 border-t-8 border-pasta-800 relative overflow-hidden">
+            <i class="ph ph-star absolute -left-20 -top-20 text-[300px] text-gray-800 opacity-20"></i>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    <div class="lg:w-1/2">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i class="ph-fill ph-star text-pasta-800 text-2xl animate-pulse"></i>
+                            <h2 class="text-pasta-800 font-sans font-bold tracking-widest uppercase text-sm">El Plato Estrella</h2>
+                        </div>
+                        <h3 class="text-5xl font-serif font-bold text-white mb-2">Specialità della Casa</h3>
+                        <h4 class="text-3xl font-serif italic text-pasta-200 mb-8 pb-6 border-b border-gray-700">Tagliatelle con Trufa Negra y Parmesano</h4>
+                        
+                        <p class="font-sans text-gray-300 leading-relaxed mb-8 text-lg">
+                            Nuestra joya de la corona. Una sinfonía de sabores terrosos y texturas sedosas que encapsula la elegancia de la alta cocina italiana.
+                        </p>
+                        
+                        <ul class="space-y-6 mb-10">
+                            <li class="flex items-start gap-4">
+                                <div class="bg-pasta-800 p-2 rounded-full mt-1"><i class="ph ph-cooking-pot text-white text-xl"></i></div>
+                                <span class="font-sans text-gray-300"><strong class="text-pasta-100">Tagliatelle artesanales:</strong> Elaborados a mano cada mañana, cortados a cuchillo.</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-pasta-800 p-2 rounded-full mt-1"><i class="ph ph-plant text-white text-xl"></i></div>
+                                <span class="font-sans text-gray-300"><strong class="text-pasta-100">Tartufo Nero:</strong> Auténtica trufa negra laminada fresca en la mesa.</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-pasta-800 p-2 rounded-full mt-1"><i class="ph ph-cheese text-white text-xl"></i></div>
+                                <span class="font-sans text-gray-300"><strong class="text-pasta-100">Parmigiano Reggiano DOP:</strong> Queso curado durante 36 meses, pura crema umami.</span>
+                            </li>
+                        </ul>
+                        
+                        <button onclick="showBooking()" class="inline-flex items-center gap-2 bg-pasta-800 text-white font-sans font-bold text-lg px-8 py-4 rounded-full hover:bg-pasta-900 transition-colors shadow-lg hover:-translate-y-1 transform">
+                            <i class="ph ph-calendar-plus text-2xl"></i> Reservar para degustar
+                        </button>
+                    </div>
+                    
+                    <div class="lg:w-1/2">
+                        <div class="relative group">
+                            <div class="absolute inset-0 bg-pasta-800 rounded-3xl transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-6 group-hover:translate-y-6 duration-500"></div>
+                            <img src="https://images.unsplash.com/photo-1626844131082-256783844137?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="" class="relative rounded-3xl shadow-2xl w-full object-cover h-[600px] z-10 border-2 border-gray-700">
+                            <div class="absolute top-6 left-6 z-20 bg-white/90 backdrop-blur text-carbon font-bold font-sans py-2 px-4 rounded-lg shadow-lg">
+                                100% Trufa Fresca
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Ingredientes -->
+        <section id="ingredientes" class="py-20 bg-white border-t border-pasta-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-albahaca-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Materia Prima</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Nuestros Ingredientes</h3>
+                    <div class="w-24 h-1 bg-tomate-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center p-8 bg-pasta-50 rounded-2xl shadow-sm border border-pasta-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-20 h-20 mx-auto bg-tomate-100 rounded-full flex items-center justify-center mb-6 text-tomate-600 shadow-inner"><i class="ph ph-drop text-4xl"></i></div>
+                        <h4 class="font-serif font-bold text-xl text-carbon mb-3">Tomate San Marzano</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Auténtico tomate italiano cultivado en las faldas del Vesubio, famoso por su dulzor.</p>
+                    </div>
+                    
+                    <div class="text-center p-8 bg-pasta-50 rounded-2xl shadow-sm border border-pasta-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-20 h-20 mx-auto bg-pasta-200 rounded-full flex items-center justify-center mb-6 text-pasta-800 shadow-inner"><i class="ph ph-cheese text-4xl"></i></div>
+                        <h4 class="font-serif font-bold text-xl text-carbon mb-3">Queso Parmigiano Reggiano</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">El rey de los quesos, con una curación excepcional que aporta una inconfundible nota de umami.</p>
+                    </div>
+                    
+                    <div class="text-center p-8 bg-pasta-50 rounded-2xl shadow-sm border border-pasta-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-20 h-20 mx-auto bg-albahaca-100 rounded-full flex items-center justify-center mb-6 text-albahaca-600 shadow-inner"><i class="ph ph-plant text-4xl"></i></div>
+                        <h4 class="font-serif font-bold text-xl text-carbon mb-3">Aceite de Oliva Virgen Extra</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Nuestro oro líquido mediterráneo, extraído en frío para preservar su máxima pureza.</p>
+                    </div>
+                    
+                    <div class="text-center p-8 bg-pasta-50 rounded-2xl shadow-sm border border-pasta-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-20 h-20 mx-auto bg-carbon rounded-full flex items-center justify-center mb-6 text-pasta-100 shadow-inner"><i class="ph ph-cooking-pot text-4xl"></i></div>
+                        <h4 class="font-serif font-bold text-xl text-carbon mb-3">Pasta Fresca Artesanal</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Elaborada a mano cada mañana por nuestros chefs, respetando la tradición de las nonnas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Carta de Viños -->
+        <section id="vinhos" class="py-20 bg-pasta-100 border-t border-pasta-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-pasta-800 font-sans font-bold tracking-widest uppercase text-sm mb-2">La Nuestra Bodega</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Carta de Vinos</h3>
+                    <div class="w-24 h-1 bg-tomate-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-tomate-600 text-center hover:shadow-xl transition-all">
+                        <i class="ph ph-wine text-5xl text-tomate-600 mb-4 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold mb-2">Chianti</h4>
+                        <p class="text-sm font-sans font-semibold text-gray-500 mb-4 uppercase tracking-wider">Toscana</p>
+                        <p class="font-sans text-sm text-gray-600">
+                            El orgullo de la Toscana. Un vino tinto estructurado, ideal para acompañar carnes y pastas ricas en salsas.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-pasta-800 text-center hover:shadow-xl transition-all">
+                        <i class="ph ph-wine text-5xl text-pasta-800 mb-4 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold mb-2">Barolo</h4>
+                        <p class="text-sm font-sans font-semibold text-gray-500 mb-4 uppercase tracking-wider">Piamonte</p>
+                        <p class="font-sans text-sm text-gray-600">
+                            Conocido como el "rey de los vinos". Un tinto robusto perfecto para maridar con nuestros platos de trufa negra.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-albahaca-600 text-center hover:shadow-xl transition-all">
+                        <i class="ph ph-champagne text-5xl text-albahaca-600 mb-4 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold mb-2">Prosecco</h4>
+                        <p class="text-sm font-sans font-semibold text-gray-500 mb-4 uppercase tracking-wider">Véneto</p>
+                        <p class="font-sans text-sm text-gray-600">
+                            El espumoso italiano por excelencia. Fresco y ligero, la mejor elección para un brindis o aperitivo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Precios -->
+        <section id="precios" class="py-20 bg-white border-t border-pasta-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Nuestra Oferta</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Precios</h3>
+                    <div class="w-24 h-1 bg-albahaca-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 max-w-5xl mx-auto">
+                    
+                    <!-- Pizzas -->
+                    <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                        <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-tomate-500 pb-3">🍕 Pizzas</h4>
+                        <ul class="space-y-5">
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Pizza Margherita</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-tomate-600 text-xl">11€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Pizza Quattro Formaggi</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-tomate-600 text-xl">13€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Pizza Prosciutto e Funghi</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-tomate-600 text-xl">14€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Pizza Diavola <span class="text-xs text-tomate-500 ml-1 uppercase">(picante)</span></span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-tomate-600 text-xl">14€</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Pastas -->
+                    <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                        <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-pasta-800 pb-3">🍝 Pastas</h4>
+                        <ul class="space-y-5">
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Spaghetti Carbonara</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-pasta-800 text-xl">15€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Tagliatelle Bolognesa</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-pasta-800 text-xl">14€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Penne Arrabbiata</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-pasta-800 text-xl">13€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline font-sans text-carbon">
+                                <span class="font-bold text-lg">Lasagna alla Bolognese</span>
+                                <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                <span class="font-bold text-pasta-800 text-xl">16€</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Izquierda Inferior (Entrantes y Vegetariano) -->
+                    <div class="flex flex-col gap-8">
+                        <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-albahaca-500 pb-3">🧀 Entrantes</h4>
+                            <ul class="space-y-5">
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Bruschetta italiana</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">7€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg max-w-[60%] leading-tight">Burrata con tomate y albahaca</span>
+                                    <span class="mx-2 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">10€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg max-w-[60%] leading-tight">Tabla de quesos italianos</span>
+                                    <span class="mx-2 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">12€</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-albahaca-600 pb-3">🥗 Vegetariano</h4>
+                            <ul class="space-y-5">
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Hamburguesa vegetal</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">12€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Pasta vegana</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">13€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Ensalada mediterránea</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-albahaca-600 text-xl">10€</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Derecha Inferior (Postres y Bebidas) -->
+                    <div class="flex flex-col gap-8">
+                        <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-yellow-500 pb-3">🍰 Postres</h4>
+                            <ul class="space-y-5">
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Tiramisú casero</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">6€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Panna Cotta</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">6€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Cannoli siciliani</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">7€</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-pasta-50 p-8 rounded-2xl shadow-sm border border-pasta-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-serif text-3xl font-bold text-carbon mb-6 flex items-center gap-3 border-b-2 border-blue-400 pb-3">🍷 Bebidas</h4>
+                            <ul class="space-y-5">
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Copa de vino italiano</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">4€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Botella de vino</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">desde 18€</span>
+                                </li>
+                                <li class="flex justify-between items-baseline font-sans text-carbon">
+                                    <span class="font-bold text-lg">Agua / refrescos</span>
+                                    <span class="mx-4 flex-grow border-b-2 border-dotted border-gray-400"></span>
+                                    <span class="font-bold text-carbon text-xl">2,50€</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: Recetas Auténticas -->
+        <section id="recetas" class="py-20 bg-pasta-50 text-carbon">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-16 border-b border-pasta-200 pb-10">
+                    <div class="flex flex-col md:flex-row gap-8 justify-between items-center">
+                        <div class="md:w-2/3">
+                            <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Filosofía del Ingrediente</h2>
+                            <h3 class="text-3xl md:text-4xl font-serif font-bold mb-4">Slow Food y Kilómetro Cero</h3>
+                            <p class="font-sans text-gray-700 leading-relaxed">
+                                Un movimiento nacido en 1986 contra el <em>fast food</em>. Reivindica que los alimentos deben ser Buenos, Limpios y Justos.
+                            </p>
+                        </div>
+                        <div class="md:w-1/3 flex justify-center text-albahaca-500">
+                            <i class="ph ph-leaf text-9xl opacity-80"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row-reverse gap-16 items-center">
+                    <div class="lg:w-1/2">
+                        <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="" class="rounded-2xl shadow-2xl border-4 border-pasta-800">
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-pasta-800 font-sans font-bold tracking-widest uppercase text-sm mb-2">Bioquímica de la Autenticidad</h2>
+                        <h3 class="text-4xl font-serif font-bold text-carbon mb-6">La Verdadera Carbonara</h3>
+                        <p class="font-sans text-gray-700 leading-relaxed mb-6">
+                            Un bastión contra la adulteración láctea. Los ingredientes son monolíticos e inflexibles. <strong>Prohibido usar nata líquida, crema, cebolla o ajo.</strong>
+                        </p>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-pasta-200 mb-6 shadow-sm">
+                            <h4 class="font-serif text-xl font-bold text-tomate-600 mb-4 border-b border-pasta-200 pb-2">Los Ingredientes Sagrados</h4>
+                            <ul class="font-sans text-gray-700 space-y-2">
+                                <li><i class="ph ph-check text-albahaca-500 mr-2"></i> 400g de Spaghetti grossi</li>
+                                <li><i class="ph ph-check text-albahaca-500 mr-2"></i> 100g de <em>Guanciale</em> genuino</li>
+                                <li><i class="ph ph-check text-albahaca-500 mr-2"></i> 2 huevos enteros + 2 yemas</li>
+                                <li><i class="ph ph-check text-albahaca-500 mr-2"></i> 70g de Queso <em>Pecorino Romano</em></li>
+                                <li><i class="ph ph-check text-albahaca-500 mr-2"></i> Pimienta negra rústica y abundante</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-pasta-200 mb-6 shadow-sm">
+                            <h4 class="font-serif text-xl font-bold text-tomate-600 mb-4 border-b border-pasta-200 pb-2">El Ritual de Preparación</h4>
+                            <ol class="font-sans text-gray-700 space-y-4 list-decimal list-inside marker:text-albahaca-500 marker:font-bold">
+                                <li><strong class="text-carbon">El Guanciale:</strong> Córtalo en tiras gruesas y dóralo a fuego medio-bajo sin aceite. Retira los trozos y reserva la grasa líquida.</li>
+                                <li><strong class="text-carbon">La Carbocrema:</strong> Mezcla enérgicamente los huevos, yemas, Pecorino y pimienta negra.</li>
+                                <li><strong class="text-carbon">La Pasta:</strong> Hierve la pasta en agua con poca sal. Reserva una taza de agua de cocción.</li>
+                                <li><strong class="text-carbon">La Magia:</strong> Pasa la pasta a la sartén con la grasa y agua de cocción para terminar de hacerla.</li>
+                                <li><strong class="text-carbon">La Emulsión:</strong> <strong>¡Apaga el fuego!</strong> Vierte el huevo y remueve vigorosamente.</li>
+                                <li><strong class="text-carbon">El Emplatado:</strong> Sirve coronando con guanciale y Pecorino.</li>
+                            </ol>
+                        </div>
+                        <p class="font-sans text-sm text-gray-500 italic">
+                            El milagro reside en la física de la emulsión estabilizando las yemas a 65°C con la grasa del guanciale.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva Sección E-E-A-T: Pasión por el Tiramisú -->
+        <section id="pasion-tiramisu" class="py-20 bg-pasta-100 border-t border-pasta-200">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <i class="ph-fill ph-heart text-5xl text-tomate-600 mb-6 inline-block opacity-80 animate-pulse"></i>
+                <h2 class="text-pasta-800 font-sans font-bold tracking-widest uppercase text-sm mb-2">Filosofía E-E-A-T</h2>
+                <h3 class="text-4xl font-serif font-bold text-carbon mb-8">Soy un apasionado del tiramisú</h3>
+                
+                <div class="prose prose-lg font-sans text-gray-700 text-left mx-auto space-y-6 bg-white p-8 md:p-12 rounded-3xl shadow-md border border-pasta-50">
+                    <p class="leading-relaxed">
+                        Mi fascinación por la gastronomía italiana, y muy en especial por el <strong>tiramisú</strong>, no nació de la lectura de un recetario, sino de una vivencia personal profundamente arraigada en mi memoria. Recuerdo vívidamente aquel viaje a la región del Véneto, donde en una pequeña y escondida <em>trattoria</em> familiar probé por primera vez la auténtica receta. No había natas montadas artificiales ni gelatinas; solo la pureza de un queso mascarpone sedoso, el amargor estimulante de un espresso recién extraído y la esponjosidad perfecta de unos bizcochos <em>savoiardi</em> elaborados a mano.
+                    </p>
+                    <p class="leading-relaxed">
+                        Aquel postre fue una revelación. Me hizo comprender que la verdadera cocina italiana es un acto de amor y respeto por la materia prima. Desde ese momento, dediqué gran parte de mi tiempo a investigar, documentar y perfeccionar la técnica de este postre legendario. He conversado con <em>nonnas</em>, he estudiado la evolución de los lácteos y he experimentado con cientos de extracciones de café para encontrar el equilibrio exacto que define a un postre magistral.
+                    </p>
+                    <p class="leading-relaxed">
+                        Hoy, a través de este espacio, quiero compartir no solo mis hallazgos técnicos, sino también esa misma emoción que sentí al probar mi primer tiramisú auténtico. Mi objetivo es que cada lector, cada visitante, comprenda la historia, la liturgia y la dedicación que se esconde detrás de cada cucharada, avalando la experiencia y el conocimiento que he forjado a lo largo de los años.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 6: Referencias Visuales & Tutoriales -->
+        <section id="references" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-white border-t border-pasta-200">
+            <div class="text-center mb-16">
+                <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Archivo Vivo</h2>
+                <h3 class="text-4xl font-serif font-bold text-carbon">Referencias Visuales & Tutoriales</h3>
+                <p class="font-sans text-gray-600 mt-4 max-w-2xl mx-auto">Las plataformas multimedia fungen como barrera de conocimiento, preservando técnicas centenarias frente a la homogeneización global.</p>
+                <div class="w-24 h-1 bg-albahaca-500 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-pasta-50 p-6 rounded-xl shadow-md border-t-4 border-tomate-500 text-center hover:shadow-xl transition-all">
+                    <a href="https://www.youtube.com/watch?v=kTq5WYjfshs" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-110 transition-transform duration-300" aria-label="Ver video de Pasta Grannies en YouTube">
+                        <i class="ph-fill ph-youtube-logo text-5xl text-tomate-600 mb-4"></i>
+                    </a>
+                    <h4 class="font-serif text-xl font-bold mb-3">Pasta Grannies</h4>
+                    <p class="font-sans text-sm text-gray-600">
+                        Antropología visual activa. Documenta a las nonnas centenarias en sus cocinas, salvando recetas hiperregionales.
+                    </p>
+                </div>
+                
+                <div class="bg-pasta-50 p-6 rounded-xl shadow-md border-t-4 border-pasta-800 text-center hover:shadow-xl transition-all">
+                    <a href="https://www.youtube.com/watch?v=5st-tpDYzos" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-110 transition-transform duration-300" aria-label="Ver video de Italia Squisita en YouTube">
+                        <i class="ph-fill ph-youtube-logo text-5xl text-pasta-800 mb-4"></i>
+                    </a>
+                    <h4 class="font-serif text-xl font-bold mb-3">Italia Squisita</h4>
+                    <p class="font-sans text-sm text-gray-600">
+                        Rigor técnico e intelectual. Chefs Michelin revelando la ciencia molecular y variaciones químicas de los clásicos.
+                    </p>
+                </div>
+
+                <div class="bg-pasta-50 p-6 rounded-xl shadow-md border-t-4 border-albahaca-600 text-center hover:shadow-xl transition-all">
+                    <a href="https://www.oven.es/historia-y-evolucion-de-la-gastronomia-italiana/" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-110 transition-transform duration-300" aria-label="Leer historia de la gastronomía italiana">
+                        <i class="ph-fill ph-youtube-logo text-5xl text-albahaca-600 mb-4"></i>
+                    </a>
+                    <h4 class="font-serif text-xl font-bold mb-3">GialloZafferano</h4>
+                    <p class="font-sans text-sm text-gray-600">
+                        La enciclopedia digital masiva. Estandarización milimétrica para democratizar el rigor culinario italiano.
+                    </p>
+                </div>
+
+                <div class="bg-pasta-50 p-6 rounded-xl shadow-md border-t-4 border-tomate-700 text-center hover:shadow-xl transition-all">
+                    <a href="https://www.youtube.com/@ChefStefanoBarbatoEs/shorts" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-110 transition-transform duration-300" aria-label="Ver shorts del Chef Stefano Barbato en YouTube">
+                        <i class="ph-fill ph-youtube-logo text-5xl text-tomate-700 mb-4"></i>
+                    </a>
+                    <h4 class="font-serif text-xl font-bold mb-3">Chef Stefano Barbato</h4>
+                    <p class="font-sans text-sm text-gray-600">
+                        Embajador emocional. Defensor vehemente de la pureza de la receta frente al marketing industrial.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Eventos Especiales -->
+        <section id="eventos" class="py-20 bg-carbon text-pasta-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-tomate-500 font-sans font-bold tracking-widest uppercase text-sm mb-2">Vive la Magia</h2>
+                    <h3 class="text-4xl font-serif font-bold text-white">Eventos Especiales</h3>
+                    <div class="w-24 h-1 bg-albahaca-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-700 text-center hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-tomate-500"></div>
+                        <i class="ph ph-pizza text-5xl text-tomate-500 mb-6 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold text-white mb-3">Noches de Pizza</h4>
+                        <p class="font-sans text-gray-300 text-sm leading-relaxed">
+                            Horno de leña a pleno rendimiento. Disfruta de la auténtica pizza napolitana contemporánea con masa madre de 48 horas de fermentación.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-700 text-center hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-pasta-800"></div>
+                        <i class="ph ph-wine text-5xl text-pasta-200 mb-6 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold text-white mb-3">Catas de Vino</h4>
+                        <p class="font-sans text-gray-300 text-sm leading-relaxed">
+                            Un recorrido enológico guiado por nuestro sumiller. Descubre los matices de las mejores bodegas del Véneto, Toscana y el Piamonte.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-700 text-center hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-albahaca-500"></div>
+                        <i class="ph ph-music-notes text-5xl text-albahaca-500 mb-6 inline-block"></i>
+                        <h4 class="font-serif text-2xl font-bold text-white mb-3">Música en Directo</h4>
+                        <p class="font-sans text-gray-300 text-sm leading-relaxed">
+                            Clásicos italianos, jazz suave y bossa nova en vivo. La atmósfera acústica perfecta para acompañar tu experiencia gastronómica.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Eventos Privados y Celebraciones -->
+        <section id="eventos-privados" class="py-20 bg-pasta-50 border-t border-pasta-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-albahaca-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Celebra con nosotros</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Eventos Privados</h3>
+                    <div class="w-24 h-1 bg-tomate-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-pasta-100 text-center hover:shadow-lg transition-all hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-tomate-100 rounded-full flex items-center justify-center mb-6 text-tomate-600 shadow-inner"><i class="ph ph-cake text-4xl"></i></div>
+                        <h4 class="font-serif text-2xl font-bold mb-3 text-carbon">Cumpleaños</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Menús personalizados, tarta artesanal y un ambiente festivo para ti y tus invitados.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-pasta-100 text-center hover:shadow-lg transition-all hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-pasta-200 rounded-full flex items-center justify-center mb-6 text-pasta-800 shadow-inner"><i class="ph ph-briefcase text-4xl"></i></div>
+                        <h4 class="font-serif text-2xl font-bold mb-3 text-carbon">Cenas de empresa</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Espacios adaptados para grupos corporativos con opciones para todos los gustos.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-pasta-100 text-center hover:shadow-lg transition-all hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-albahaca-100 rounded-full flex items-center justify-center mb-6 text-albahaca-600 shadow-inner"><i class="ph ph-champagne text-4xl"></i></div>
+                        <h4 class="font-serif text-2xl font-bold mb-3 text-carbon">Eventos privados</h4>
+                        <p class="font-sans text-sm text-gray-600 leading-relaxed">Reserva una zona exclusiva o el local entero. Ideal para aniversarios o bodas íntimas.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center">
+                    <button onclick="showBooking()" class="inline-block bg-carbon text-white font-sans font-semibold px-8 py-3 rounded-full hover:bg-gray-800 transition-colors shadow-md">
+                        Solicitar información
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Promoción (Ticket Especial) -->
+        <section id="promocion" class="py-16 bg-pasta-200 border-y-4 border-tomate-500">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="bg-white p-8 md:p-12 rounded-3xl shadow-xl border-4 border-dashed border-tomate-500 relative overflow-hidden hover:scale-[1.02] transition-transform duration-300">
+                    <i class="ph-fill ph-ticket absolute -right-10 -bottom-10 text-[200px] text-pasta-100 opacity-60 transform rotate-12"></i>
+                    
+                    <div class="relative z-10">
+                        <div class="inline-flex items-center justify-center bg-tomate-100 text-tomate-600 p-5 rounded-full mb-6 shadow-inner"><i class="ph ph-pizza text-6xl"></i></div>
+                        <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Promoción Exclusiva</h2>
+                        <h3 class="text-4xl md:text-6xl font-serif font-bold text-carbon mb-4">Martes de Pizza</h3>
+                        <p class="font-sans text-2xl md:text-3xl text-gray-700 font-medium mb-6">Todas las pizzas a <span class="text-tomate-600 text-5xl md:text-6xl font-bold ml-2">10€</span></p>
+                        <p class="font-sans text-sm text-gray-500 italic max-w-lg mx-auto bg-pasta-50 p-4 rounded-xl border border-pasta-200">
+                            * Promoción válida todos los martes. Disfruta de la auténtica masa madre italiana cocida en horno de leña.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Opiniones de Clientes -->
+        <section id="opiniones" class="py-20 bg-white border-t border-pasta-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-albahaca-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">La voz de nuestros comensales</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Opiniones y Experiencias</h3>
+                    <div class="w-24 h-1 bg-tomate-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12">
+                    <div class="lg:w-1/3 bg-pasta-50 p-8 rounded-3xl shadow-md border border-pasta-200 h-fit sticky top-24">
+                        <h4 class="font-serif text-2xl font-bold text-carbon mb-6">Deja tu reseña</h4>
+                        <form id="form-opinion" class="space-y-4">
+                            <div>
+                                <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Tu nombre</label>
+                                <input type="text" id="op-nombre" required class="w-full bg-white border border-pasta-200 rounded-xl p-3 focus:outline-none focus:border-tomate-500 transition-colors" placeholder="Ej. Giulia Rossi">
+                            </div>
+                            <div>
+                                <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Valoración</label>
+                                <select id="op-valoracion" class="w-full bg-white border border-pasta-200 rounded-xl p-3 focus:outline-none focus:border-tomate-500 transition-colors text-gray-700">
+                                    <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                                    <option value="4">⭐⭐⭐⭐ Muy bueno</option>
+                                    <option value="3">⭐⭐⭐ Bueno</option>
+                                    <option value="2">⭐⭐ Regular</option>
+                                    <option value="1">⭐ Podría mejorar</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Tu experiencia</label>
+                                <textarea id="op-mensaje" required rows="4" class="w-full bg-white border border-pasta-200 rounded-xl p-3 focus:outline-none focus:border-tomate-500 transition-colors resize-none" placeholder="Cuéntanos qué te pareció la comida y el servicio..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-albahaca-600 text-white font-sans font-bold text-lg py-3 rounded-xl hover:bg-albahaca-700 transition-colors shadow-md">
+                                Publicar opinión
+                            </button>
+                        </form>
+                        <div id="msg-opinion-exito" class="hidden mt-4 p-4 bg-albahaca-100 text-albahaca-900 rounded-xl text-center font-sans text-sm font-semibold animate-[fadeIn_0.5s_ease-in-out]">
+                            ¡Grazie! Tu opinión ha sido publicada.
+                        </div>
+                    </div>
+
+                    <div class="lg:w-2/3 space-y-6" id="lista-opiniones">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-pasta-100">
+                            <div class="flex justify-between items-start mb-4">
+                                <div><h5 class="font-bold text-carbon text-lg">María Fernández</h5><p class="text-xs text-gray-500">Hace 2 días</p></div>
+                                <div class="text-yellow-400 text-xl tracking-widest">★★★★★</div>
+                            </div>
+                            <p class="font-sans text-gray-600 leading-relaxed text-sm">La mejor pizza Diavola que he probado fuera de Nápoles. El ambiente es increíble.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-pasta-100">
+                            <div class="flex justify-between items-start mb-4">
+                                <div><h5 class="font-bold text-carbon text-lg">Carlos Mendoza</h5><p class="text-xs text-gray-500">Hace 1 semana</p></div>
+                                <div class="text-yellow-400 text-xl tracking-widest">★★★★★</div>
+                            </div>
+                            <p class="font-sans text-gray-600 leading-relaxed text-sm">Fui al evento de música en directo. Fue una noche mágica, el vino Chianti y el Tiramisú, espectaculares.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 7: Llamada a la acción Reservar -->
+        <section id="reservas" class="py-24 bg-tomate-600 relative overflow-hidden">
+            <i class="ph ph-fork-knife absolute -right-20 -bottom-20 text-[300px] text-tomate-500 opacity-30"></i>
+            
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <h2 class="text-pasta-200 font-sans font-bold tracking-widest uppercase text-sm mb-2">Vive la Experiencia</h2>
+                <h3 class="text-5xl font-serif font-bold text-white mb-8">Siéntate a Nuestra Mesa</h3>
+                
+                <button onclick="showBooking()" class="inline-block bg-white text-tomate-600 font-serif font-bold text-2xl py-6 px-12 rounded-full shadow-2xl hover:bg-pasta-50 hover:scale-105 transition-all duration-300 mt-4 border-4 border-pasta-100/50 focus:outline-none">
+                    Reservar Mesa
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección 8: Ubicación y Horarios -->
+        <section id="ubicacion" class="py-20 bg-pasta-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-tomate-600 font-sans font-bold tracking-widest uppercase text-sm mb-2">Ven a visitarnos</h2>
+                    <h3 class="text-4xl font-serif font-bold text-carbon">Ubicación y Horarios</h3>
+                    <div class="w-24 h-1 bg-albahaca-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="lg:w-1/3 space-y-8 bg-white p-8 rounded-2xl shadow-lg border border-pasta-200 w-full">
+                        <div class="flex items-start gap-4">
+                            <i class="ph ph-map-pin text-3xl text-tomate-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-serif font-bold text-xl text-carbon">Dirección</h4>
+                                <p class="font-sans text-gray-600 mt-2">Calle Italia 12</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="ph ph-clock text-3xl text-albahaca-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-serif font-bold text-xl text-carbon">Horarios</h4>
+                                <p class="font-sans text-gray-600 mt-2 leading-relaxed">Lunes – Domingo<br>13:00 - 23:00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="ph ph-phone text-3xl text-pasta-800 mt-1"></i>
+                            <div>
+                                <h4 class="font-serif font-bold text-xl text-carbon">Contacto</h4>
+                                <p class="font-sans text-gray-600 mt-2">+34 678 987 654</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:w-2/3 w-full h-80 lg:h-96 rounded-2xl overflow-hidden shadow-lg border-4 border-white relative group">
+                        <div class="absolute inset-0 bg-carbon/10 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="[Image of Mapa de calles]" class="w-full h-full object-cover">
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20 text-tomate-600 animate-bounce">
+                            <i class="ph-fill ph-map-pin text-6xl drop-shadow-lg filter drop-shadow-[0_4px_4px_rgba(0,0,0,0.5)]"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </div> <!-- Fin de home-view -->
+
+        <!-- VISTA DE RESERVA (Landing Page) -->
+        <div id="booking-view" class="hidden min-h-screen pt-20 bg-pasta-50 pb-20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+                <button onclick="showHome()" class="flex items-center gap-2 text-carbon hover:text-tomate-600 transition-colors font-sans font-semibold mb-8">
+                    <i class="ph ph-arrow-left text-2xl"></i> Volver a la página principal
+                </button>
+
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-t-8 border-tomate-600 relative">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-pasta-100 rounded-bl-full -z-0"></div>
+                    
+                    <div class="p-8 sm:p-12 relative z-10">
+                        <div class="text-center mb-10">
+                            <i class="ph ph-calendar-check text-5xl text-tomate-600 mb-4 inline-block"></i>
+                            <h2 class="text-4xl font-serif font-bold text-carbon">Tu Reserva</h2>
+                            <p class="font-sans text-gray-600 mt-2">Completa los datos para asegurar tu experiencia gastronómica.</p>
+                        </div>
+
+                        <form id="landing-form-reserva" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Nombre completo</label>
+                                    <div class="relative">
+                                        <i class="ph ph-user absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl"></i>
+                                        <input type="text" id="res-nombre" required class="w-full bg-pasta-50 border border-pasta-200 rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:border-tomate-500 transition-colors" placeholder="Ej. Marco Rossi">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Teléfono</label>
+                                    <div class="relative">
+                                        <i class="ph ph-phone absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl"></i>
+                                        <input type="tel" id="res-telefono" required class="w-full bg-pasta-50 border border-pasta-200 rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:border-tomate-500 transition-colors" placeholder="Ej. +34 600 000 000">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Día de reserva</label>
+                                    <div class="relative">
+                                        <i class="ph ph-calendar absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl"></i>
+                                        <input type="date" id="res-dia" required class="w-full bg-pasta-50 border border-pasta-200 rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:border-tomate-500 transition-colors text-gray-700">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block font-sans text-sm font-bold mb-2 text-gray-700">Hora</label>
+                                    <div class="relative">
+                                        <i class="ph ph-clock absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl"></i>
+                                        <input type="time" id="res-hora" required class="w-full bg-pasta-50 border border-pasta-200 rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:border-tomate-500 transition-colors text-gray-700">
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="w-full mt-8 bg-tomate-600 text-white font-sans font-bold text-xl py-5 rounded-xl hover:bg-tomate-700 transition-colors shadow-xl hover:-translate-y-1 transform">
+                                Confirmar Reserva
+                            </button>
+                        </form>
+
+                        <div id="success-message" class="hidden text-center py-10 animate-[fadeIn_0.5s_ease-in-out]">
+                            <div class="w-24 h-24 bg-albahaca-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="ph ph-check-circle text-6xl text-albahaca-600"></i>
+                            </div>
+                            <h3 class="text-3xl font-serif font-bold text-carbon mb-4">¡Reserva Confirmada!</h3>
+                            <p class="font-sans text-lg text-gray-600 mb-8" id="success-details">
+                                Gracias, <span id="out-nombre" class="font-bold"></span>. Te esperamos el <span id="out-dia" class="font-bold"></span> a las <span id="out-hora" class="font-bold"></span>.
+                            </p>
+                            <button onclick="showHome()" class="inline-block bg-carbon text-white font-sans font-semibold px-8 py-3 rounded-full hover:bg-gray-800 transition-colors">
+                                Volver al inicio
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer Actualizado con Impacto Visual, Pasta, RRSS y Datos del Autor -->
+    <footer class="bg-carbon text-pasta-100 py-16 border-t-8 border-tomate-600 relative overflow-hidden">
+        <!-- Imagen de Pasta de fondo con opacidad baja -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="" class="w-full h-full object-cover opacity-15">
+            <div class="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/80 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-12 text-center md:text-left">
+                <!-- Logo & Texto -->
+                <div class="md:w-1/2">
+                    <div class="flex justify-center md:justify-start items-center gap-2 mb-4">
+                        <i class="ph ph-fork-knife text-3xl text-albahaca-500"></i>
+                        <span class="font-serif text-3xl font-bold tracking-wide text-white">L'Essenza <span class="italic text-tomate-500">Italiana</span></span>
+                    </div>
+                    <p class="font-sans text-sm text-gray-300 max-w-md mx-auto md:mx-0 mb-6 leading-relaxed">
+                        La gastronomía italiana no es un museo petrificado, es una institución viviente y palpitante, guiada por un inquebrantable compás humano de disfrute y sociabilidad.
+                    </p>
+                    
+                    <!-- Botones de Redes Sociales para Compartir -->
+                    <div class="mt-8">
+                        <span class="block font-sans text-sm font-bold text-white mb-3 tracking-widest uppercase">Compartir esta experiencia:</span>
+                        <div class="flex items-center justify-center md:justify-start gap-4">
+                            <a href="https://api.whatsapp.com/send?text=Descubre%20L'Essenza%20Italiana%20-%20https://www.angelamonasterio.com" target="_blank" rel="noopener noreferrer" class="bg-green-500 text-white p-3 rounded-full hover:bg-green-400 hover:scale-110 transition-all shadow-lg" aria-label="Compartir en WhatsApp">
+                                <i class="ph-fill ph-whatsapp-logo text-2xl"></i>
+                            </a>
+                            <a href="https://t.me/share/url?url=https://www.angelamonasterio.com&text=Descubre%20L'Essenza%20Italiana" target="_blank" rel="noopener noreferrer" class="bg-blue-500 text-white p-3 rounded-full hover:bg-blue-400 hover:scale-110 transition-all shadow-lg" aria-label="Compartir en Telegram">
+                                <i class="ph-fill ph-telegram-logo text-2xl"></i>
+                            </a>
+                            <a href="https://twitter.com/intent/tweet?url=https://www.angelamonasterio.com&text=Descubre%20L'Essenza%20Italiana" target="_blank" rel="noopener noreferrer" class="bg-gray-800 text-white p-3 rounded-full hover:bg-gray-700 hover:scale-110 transition-all shadow-lg border border-gray-600" aria-label="Compartir en X">
+                                <i class="ph-fill ph-x-logo text-2xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contacto -->
+                <div class="md:w-1/3 flex flex-col md:items-end">
+                    <h4 class="font-serif text-2xl font-bold text-white mb-6 border-b-2 border-tomate-500 pb-2 inline-block">Contacto</h4>
+                    <ul class="space-y-4 font-sans text-gray-300">
+                        <li class="flex items-center justify-center md:justify-end gap-3">
+                            <span class="text-right">Calle Italia 12</span> <i class="ph-fill ph-map-pin text-tomate-500 text-2xl"></i>
+                        </li>
+                        <li class="flex items-center justify-center md:justify-end gap-3">
+                            <span class="text-right">+34 678 987 654</span> <i class="ph-fill ph-phone text-tomate-500 text-2xl"></i>
+                        </li>
+                        <li class="flex items-center justify-center md:justify-end gap-3">
+                            <span class="text-right">Lunes – Domingo<br>13:00 - 23:00</span> <i class="ph-fill ph-clock text-tomate-500 text-2xl"></i>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Firma y Año Dinámico -->
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="font-sans text-sm text-gray-400">
+                    &copy; <span id="current-year"></span>. Creado por <span class="font-bold text-pasta-200">Angela monasterio</span>.
+                </p>
+                <a href="https://www.angelamonasterio.com" target="_blank" rel="noopener noreferrer" class="font-sans text-sm font-bold text-tomate-500 hover:text-tomate-400 transition-colors flex items-center gap-2">
+                    <i class="ph ph-globe"></i> www.angelamonasterio.com
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lógica de Interactividad y Aplicación -->
+    <script>
+        // Año Dinámico en el Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('menu-btn');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuLinks = document.querySelectorAll('.menu-link');
+            const header = document.getElementById('main-header');
+            let isMenuOpen = false;
+
+            const toggleMenu = () => {
+                isMenuOpen = !isMenuOpen;
+                if (isMenuOpen) {
+                    mobileMenu.classList.remove('translate-x-full');
+                    menuIcon.classList.remove('ph-list');
+                    menuIcon.classList.add('ph-x');
+                    menuIcon.classList.add('text-tomate-600');
+                    document.body.classList.add('overflow-hidden');
+                } else {
+                    mobileMenu.classList.add('translate-x-full');
+                    menuIcon.classList.add('ph-list');
+                    menuIcon.classList.remove('ph-x');
+                    menuIcon.classList.remove('text-tomate-600');
+                    document.body.classList.remove('overflow-hidden');
+                }
+            };
+
+            menuBtn.addEventListener('click', toggleMenu);
+
+            window.showBooking = () => {
+                document.getElementById('home-view').classList.add('hidden');
+                document.getElementById('booking-view').classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                
+                const formElement = document.getElementById('landing-form-reserva');
+                const successMsg = document.getElementById('success-message');
+                if(formElement && successMsg) {
+                    formElement.classList.remove('hidden');
+                    successMsg.classList.add('hidden');
+                    formElement.reset();
+                }
+            };
+
+            window.showHome = () => {
+                document.getElementById('booking-view').classList.add('hidden');
+                document.getElementById('home-view').classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+
+            menuLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    if (isMenuOpen) toggleMenu();
+                    
+                    const href = link.getAttribute('href');
+                    if (href === '#reservas-landing') {
+                        e.preventDefault(); 
+                        showBooking();
+                    } else if (href.startsWith('#')) {
+                        if (document.getElementById('home-view').classList.contains('hidden')) {
+                            showHome();
+                        }
+                    }
+                });
+            });
+
+            const mainFormReserva = document.getElementById('landing-form-reserva');
+            if (mainFormReserva) {
+                mainFormReserva.addEventListener('submit', (e) => {
+                    e.preventDefault(); 
+                    const nombre = document.getElementById('res-nombre').value;
+                    const dia = document.getElementById('res-dia').value;
+                    const hora = document.getElementById('res-hora').value;
+
+                    document.getElementById('out-nombre').textContent = nombre;
+                    document.getElementById('out-dia').textContent = dia;
+                    document.getElementById('out-hora').textContent = hora;
+
+                    mainFormReserva.classList.add('hidden');
+                    document.getElementById('success-message').classList.remove('hidden');
+                });
+            }
+
+            const formOpinion = document.getElementById('form-opinion');
+            if (formOpinion) {
+                formOpinion.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    const nombre = document.getElementById('op-nombre').value;
+                    const valoracion = parseInt(document.getElementById('op-valoracion').value);
+                    const mensaje = document.getElementById('op-mensaje').value;
+                    
+                    let estrellas = '';
+                    for(let i=0; i<5; i++) {
+                        if(i < valoracion) estrellas += '★';
+                        else estrellas += '☆';
+                    }
+
+                    const nuevaOpinion = document.createElement('div');
+                    nuevaOpinion.className = 'bg-white p-6 rounded-2xl shadow-sm border border-pasta-100 animate-[fadeIn_0.5s_ease-in-out]';
+                    nuevaOpinion.innerHTML = `
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h5 class="font-bold text-carbon text-lg">${nombre}</h5>
+                                <p class="text-xs text-gray-500">Justo ahora</p>
+                            </div>
+                            <div class="text-yellow-400 text-xl tracking-widest">
+                                ${estrellas}
+                            </div>
+                        </div>
+                        <p class="font-sans text-gray-600 leading-relaxed text-sm">
+                            ${mensaje}
+                        </p>
+                    `;
+
+                    const listaOpiniones = document.getElementById('lista-opiniones');
+                    listaOpiniones.insertBefore(nuevaOpinion, listaOpiniones.firstChild);
+
+                    document.getElementById('msg-opinion-exito').classList.remove('hidden');
+                    formOpinion.reset();
+                    
+                    setTimeout(() => {
+                        document.getElementById('msg-opinion-exito').classList.add('hidden');
+                    }, 4000);
+                });
+            }
+
+            const logo = document.querySelector('header .flex-shrink-0');
+            if (logo) {
+                logo.style.cursor = 'pointer';
+                logo.addEventListener('click', () => {
+                    showHome();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 10) {
+                    header.classList.add('shadow-md', 'bg-pasta-50/95');
+                    header.classList.remove('bg-pasta-50/90', 'shadow-sm');
+                } else {
+                    header.classList.remove('shadow-md', 'bg-pasta-50/95');
+                    header.classList.add('bg-pasta-50/90', 'shadow-sm');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
